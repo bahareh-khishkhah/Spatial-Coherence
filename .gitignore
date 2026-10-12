@@ -1,0 +1,7 @@
+/data/*.csv
+/results/
+*.mat
+*.fig
+*.asv
+.mlx.autosave
+.DS_Store

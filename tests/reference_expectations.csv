@@ -1,0 +1,12 @@
+Metric,Expected,Tolerance
+median_centroid_MHz,0.9250390414935554,1e-07
+median_bandwidth_MHz,0.6142544147951146,1e-07
+first_crossing_low_sensors,18,0
+first_crossing_mid_sensors,12,0
+first_crossing_high_sensors,12,0
+low_power_fraction,0.43530754204120126,1e-07
+mid_power_fraction,0.3398767649062847,1e-07
+high_power_fraction,0.09587706448197963,1e-07
+uniform_K64_heldout,0.23860874406884758,1e-07
+greedy_K64_heldout,0.35936014872327204,1e-07
+random_K64_mean_heldout,0.5592282717185764,1e-07

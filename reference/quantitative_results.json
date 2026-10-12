@@ -1,0 +1,128 @@
+{
+  "data_filename": "sensor_data_Linear_Top.csv",
+  "input_sha256": "fae1c035257ecdf9b221c4a7146c0803ff40ed58afc959d4f616300b4321fe16",
+  "shape": [
+    256,
+    1207
+  ],
+  "sampling_frequency_assumed_MHz": 50.0,
+  "median_centroid_MHz": 0.9250390414935554,
+  "median_bandwidth_MHz": 0.6142544147951146,
+  "median_peak_freq_MHz": 0.49710024855012425,
+  "median_arrival_peak_us": 11.010000000000002,
+  "mean_absolute_zero_lag_adjacent": 0.9616528912916501,
+  "bands_MHz": [
+    [
+      0.1,
+      0.8
+    ],
+    [
+      0.8,
+      1.8
+    ],
+    [
+      1.8,
+      3.5
+    ]
+  ],
+  "windowed_power_fractions": [
+    0.43530754204120126,
+    0.3398767649062847,
+    0.09587706448197963
+  ],
+  "first_crossing_below_0p5_in_sensors": [
+    18,
+    12,
+    12
+  ],
+  "crossing_mm": [
+    1.8,
+    1.2000000000000002,
+    1.2000000000000002
+  ],
+  "band_similarity_at_d1": [
+    0.9976735694046733,
+    0.9876514457227233,
+    0.9707748591196991
+  ],
+  "band_similarity_at_d8": [
+    0.8621655699722839,
+    0.5830724109113731,
+    0.606599392807747
+  ],
+  "fraction_within_0p1_3p5MHz": 0.8710613714294656,
+  "adjacent_lag_median_abs_ns": 40.0,
+  "adjacent_lag_fraction_at_maxlag": 0.0,
+  "lag_min_ns": -40.0,
+  "lag_max_ns": 60.00000000000001,
+  "window_sensitivity": [
+    {
+      "band": "0.1-0.8",
+      "hann_span": 18,
+      "rect_span": 17,
+      "hann_sim_d8": 0.8621655699722839,
+      "rect_sim_d8": 0.8552613446456937
+    },
+    {
+      "band": "0.8-1.8",
+      "hann_span": 12,
+      "rect_span": 10,
+      "hann_sim_d8": 0.5830724109113731,
+      "rect_sim_d8": 0.5377930227060745
+    },
+    {
+      "band": "1.8-3.5",
+      "hann_span": 12,
+      "rect_span": 11,
+      "hann_sim_d8": 0.606599392807747,
+      "rect_sim_d8": 0.582054980406435
+    }
+  ],
+  "random_permutation_trials": 100,
+  "subset_errors": [
+    {
+      "K": 32,
+      "uniform_heldout": 0.5422922557855627,
+      "coherence_heldout": 0.6141744087422829,
+      "random_heldout_mean": 0.9120857195915169,
+      "random_heldout_sd": 0.28993885273936437,
+      "uniform_full": 0.5075002872582081,
+      "coherence_full": 0.5747900401854734,
+      "random_full_mean": 0.8533603433399939,
+      "random_full_sd": 0.27085888191287505
+    },
+    {
+      "K": 64,
+      "uniform_heldout": 0.23860874406884758,
+      "coherence_heldout": 0.35936014872327204,
+      "random_heldout_mean": 0.5592282717185764,
+      "random_heldout_sd": 0.12642254772944617,
+      "uniform_full": 0.20660302026831426,
+      "coherence_full": 0.31186220744745324,
+      "random_full_mean": 0.48444115067488314,
+      "random_full_sd": 0.10995810523140213
+    },
+    {
+      "K": 128,
+      "uniform_heldout": 0.08265788235462261,
+      "coherence_heldout": 0.16384270559822742,
+      "random_heldout_mean": 0.2719484034627657,
+      "random_heldout_sd": 0.06396368167400143,
+      "uniform_full": 0.05840026516352084,
+      "coherence_full": 0.11314866595249366,
+      "random_full_mean": 0.1921363519153051,
+      "random_full_sd": 0.04472266712322673
+    },
+    {
+      "K": 256,
+      "uniform_heldout": 0.0,
+      "coherence_heldout": 0.0,
+      "random_heldout_mean": 0.0,
+      "random_heldout_sd": 0.0,
+      "uniform_full": 0.0,
+      "coherence_full": 0.0,
+      "random_full_mean": 0.0,
+      "random_full_sd": 0.0
+    }
+  ]
+}

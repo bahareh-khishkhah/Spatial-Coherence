@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated conference manuscript when using these MATLAB analyses."
+title: "Frequency-Dependent Spatial Coherence Analysis for Linear-Array Photoacoustics"
+type: software
+authors:
+  - family-names: Khishkhah
+    given-names: Bahareh
+version: 0.1.0
+release-date: 2026-10-10
+license: MIT
+keywords:
+  - photoacoustics
+  - linear-array
+  - spatial-coherence
+  - MATLAB
